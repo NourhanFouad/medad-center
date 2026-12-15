@@ -176,6 +176,26 @@ ul,ol{margin:0;padding:0;list-style:none}
 .grid-table td.off{color:var(--line-2);text-align:center}
 .table-note{margin-top:12px;font-size:13px;color:var(--muted)}
 
+/* day-by-day list for small screens (the table is for wider screens) */
+.days{display:grid;gap:10px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 14px 10px}
+.day h3{
+  font-size:15px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;
+  padding-bottom:8px;border-bottom:1px solid var(--line);margin-bottom:4px
+}
+.day h3 span{font-family:var(--font-body);font-size:11.5px;font-weight:500;color:var(--muted)}
+.day ul{display:grid}
+.day li{display:flex;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.day li:last-child{border-bottom:0}
+.day li b{
+  flex:0 0 62px;font-family:var(--font-head);font-size:12.5px;color:var(--green-d);
+  background:var(--green-soft);border-radius:7px;text-align:center;padding:3px 0;height:fit-content
+}
+.day li span{display:flex;flex-direction:column;font-size:14px;font-weight:600;line-height:1.45}
+.day li em{font-style:normal;font-weight:400;font-size:11.5px;color:var(--muted);margin-top:1px}
+@media (max-width:699px){.table-wrap{display:none}}
+@media (min-width:700px){.days{display:none}}
+
 /* prices */
 .plans{display:grid;gap:14px}
 .plan{
